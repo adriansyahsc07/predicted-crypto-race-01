@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+tide_state.json
+tide_state.tmp
+*.log
+.env
